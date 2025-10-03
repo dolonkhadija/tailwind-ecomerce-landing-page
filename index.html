@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- fontawesome -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./dist/style.css">
+  
+
+ </head>
+<body>
+  <header class="bg-gray-900 text-gray-200 shadow-md sticky top-0 z-50 ">
+  <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+    <a href="#" class="text-3xl font-bold text-gray-200">
+   The Brand
+    </a>
+
+    <nav class="hidden md:flex items-center space-x-6 text-lg">
+      <a href="#" class="text-gray-200 hover:text-gray-900 transition-colors duration-300">Home</a>
+      <a href="#" class="text-gray-200 hover:text-gray-900 transition-colors duration-300">Products</a>
+      <a href="#" class="text-gray-200 hover:text-gray-900 transition-colors duration-300">Offers</a>
+      <a href="#" class="text-gray-200 hover:text-gray-900 transition-colors duration-300">Contact</a>
+    </nav>
+
+    <div class="flex items-center space-x-4">
+      <button class="text-gray-200  focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+      </button>
+      <button class="text-gray-200 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.182 1.953.664 2.556L9 21h4.632a2 2 0 001.995-1.879L18 9.714m-6.427 6.427a1 1 0 11-1.414-1.414 1 1 0 011.414 1.414z" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+<!-- hero  -->
+ <section id="hero-slider" class="relative w-full h-screen overflow-hidden">
+  <!-- Slide 1 -->
+  <div class="slide absolute top-0 left-0 w-full h-full bg-cover bg-center transition-opacity duration-1000 ease-in-out opacity-0" style="background-image: url('./src/img/83b3e26f-8ab7-4167-bad6-5af1dd2dd2a4.png');">
+    <div class="absolute inset-0 bg-black/25"></div>
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="slide absolute top-0 left-0 w-full h-full bg-cover bg-center transition-opacity duration-1000 ease-in-out opacity-0" style="background-image: url('./src/img/istockphoto-1972284692-612x612.webp');">
+    <div class="absolute inset-0 bg-black/25"></div>
+  </div>
+
+  <!-- Slide 3 -->
+  <div class="slide absolute top-0 left-0 w-full h-full bg-cover bg-center transition-opacity duration-1000 ease-in-out opacity-0" style="background-image: url('./src/img/istockphoto-1200037155-612x612.webp');">
+    <div class="absolute inset-0 bg-black/25"></div>
+  </div>
+  <div class="absolute inset-0 flex flex-col items-center justify-center bg-black bg-opacity-40 text-center px-4">
+    <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-4 animate-fade-in">
+      This season's best deals
+    </h1>
+    <p class="text-xl md:text-xl text-gray-200 mb-8 max-w-2xl animate-fade-in-up delay-200">
+     Up to 50% off on your favorite fashion, gadgets, and more!
+    </p>
+    <a href="#" class="bg-white text-gray-800 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-200 transition-colors duration-300 animate-slide-in-up delay-400">
+     Buy Now
+    </a>
+  </div>
+</section>
+ <!-- feature  -->
+ 
+<section class="container mx-auto px-4 py-20 ">
+  <div class="text-center">
+    <h2 class="text-4xl font-extrabold text-gray-900">
+      Discover Our Core Features
+    </h2>
+    <p class=" text-xl mt-4 text-gray-600 px-6 sm:px-12 md:px-24">
+      Experience the difference with our advanced features, designed to simplify your workflow and enhance productivity.<br> From seamless integration to intelligent insights, we've built a solution that works for you.
+    </p>
+  </div>
+   <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 pt-20">
+      <!-- Product 1 -->
+      <div class="bg-white shadow rounded-lg overflow-hidden text-center">
+        <img src="./src/img/istockphoto-163217996-612x612.jpg" alt="Raglan Sleeve T-Shirt" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="font-medium text-gray-800 mb-2">Raglan Sleeve T-Shirt</h3>
+          <div class="flex justify-center mb-2">
+            <span class="text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </span>
+          </div>
+          <p class="font-bold text-gray-900">$40.00</p>
+          <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 mt-5 px-4 rounded-md">
+              Add to Cart
+            </button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <d iv class="bg-white shadow rounded-lg overflow-hidden text-center">
+        <img src="./src/img/istockphoto-182167350-612x612.jpg" alt="Kimnon Sleeve Top" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="font-medium text-gray-800 mb-2">Kimnon Sleeve Top</h3>
+          <div class="flex justify-center mb-2">
+            <span class="text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </span>
+          </div>
+          <p class="font-bold text-gray-900">$35.00</p>
+          <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 mt-5 px-4 rounded-md">
+            Add to Cart
+           </button>
+        </div>
+      </d>
+
+      <!-- Product 3 -->
+      <div class="bg-white shadow rounded-lg overflow-hidden text-center">
+        <img src="./src/img/istockphoto-1053046212-612x612.jpg" alt="Raglan Sleeve T-Shirt" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="font-medium text-gray-800 mb-2">Raglan Sleeve T-Shirt</h3>
+          <div class="flex justify-center mb-2">
+              <span class="text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </span>
+          </div>
+          <p class="font-bold text-gray-900 ">$42.00</p>
+          <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 mt-5 px-4 rounded-md ">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="bg-white shadow rounded-lg overflow-hidden text-center">
+        <img src="./src/img/istockphoto-1358286649-612x612.jpg" alt="Mesh Shirt" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="font-medium text-gray-800 mb-2">Mesh Shirt</h3>
+          <div class="flex justify-center mb-2">
+            <span class="text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </span>
+          </div>
+          <p class="font-bold text-gray-900">$30.00</p>
+          <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 mt-5 px-4 rounded-md">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 pt-20">
+      <!-- Product 1 -->
+      <div class="bg-white shadow rounded-lg overflow-hidden text-center">
+        <img src="./src/img/photo-1701850508179-da07acb2c6bb.avif" alt="Raglan Sleeve T-Shirt" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="font-medium text-gray-800 mb-2">Raglan Sleeve T-Shirt</h3>
+          <div class="flex justify-center mb-2">
+            <span class="text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </span>
+          </div>
+          <p class="font-bold text-gray-900">$40.00</p>
+          <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 mt-5 px-4 rounded-md">
+              Add to Cart
+            </button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <d iv class="bg-white shadow rounded-lg overflow-hidden text-center">
+        <img src="./src/img/photo-1728485305423-34903b30577f.avif" alt="Kimnon Sleeve Top" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="font-medium text-gray-800 mb-2">Kimnon Sleeve Top</h3>
+          <div class="flex justify-center mb-2">
+            <span class="text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </span>
+          </div>
+          <p class="font-bold text-gray-900">$35.00</p>
+          <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 mt-5 px-4 rounded-md">
+            Add to Cart
+           </button>
+        </div>
+      </d>
+
+      <!-- Product 3 -->
+      <div class="bg-white shadow rounded-lg overflow-hidden text-center">
+        <img src="./src/img/photo-1728871228384-0bb8199a948e.avif" alt="Raglan Sleeve T-Shirt" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="font-medium text-gray-800 mb-2">Raglan Sleeve T-Shirt</h3>
+          <div class="flex justify-center mb-2">
+              <span class="text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </span>
+          </div>
+          <p class="font-bold text-gray-900 ">$42.00</p>
+          <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 mt-5 px-4 rounded-md ">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="bg-white shadow rounded-lg overflow-hidden text-center">
+        <img src="./src/img/istockphoto-475885598-612x612.jpg" alt="Mesh Shirt" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="font-medium text-gray-800 mb-2">Mesh Shirt</h3>
+          <div class="flex justify-center mb-2">
+            <span class="text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </span>
+          </div>
+          <p class="font-bold text-gray-900">$30.00</p>
+          <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 mt-5 px-4 rounded-md">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- style -->
+<section class="container mx-auto px-4 py-20 ">
+  <div class="text-center">
+    <h2 class="text-4xl font-extrabold text-gray-900">
+      Curate a Life of Style.
+    </h2>
+    <p class=" text-xl mt-4 text-gray-600 px-6 sm:px-12 md:px-24">From everyday essentials to statement pieces, find everything you need to express 
+    
+    </p>
+  </div>
+  
+   
+<div class="flex flex-wrap md:flex-nowrap mt-10 container mx-auto px-4 ">
+    <div class="w-full md:flex-1">
+        <img src="./src/img/photo-1581113968795-f02824df6b89.avif" class="w-full h-auto" alt="">
+    </div>
+    <div class="w-full md:flex-1">
+        <img src="./src/img/photo-1576775068104-807d10cdf0ea.avif" class="w-full h-auto" alt="">
+    </div>
+    <div class="w-full md:flex-1">
+        <img src="./src/img/photo-1582509041929-9df5a97eddda.avif" class="w-full h-auto" alt="">
+    </div>
+</div>
+    </section>
+<!-- service -->
+ <section class="py-20 bg-white">
+  <div class="max-w-7xl container mx-auto px-4">
+    <!-- Section Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-extrabold text-gray-900">Experience a Better Way</h2>
+      <p class="mt-4 text-gray-600 max-w-3xl mx-auto text-xl">
+        We've crafted a seamless experience to make your journey effortless and enjoyable.
+      </p>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <!-- Card 1 -->
+      <div class="p-8 text-center border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transform hover:scale-105 transition duration-300 bg-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-blue-500 mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+        </svg>
+        <h3 class="text-xl font-semibold text-gray-900">Swift Delivery</h3>
+        <p class="mt-2 text-gray-600 text-lg">Lightning-fast shipping on every order with no extra cost.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="p-8 text-center border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transform hover:scale-105 transition duration-300 bg-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-green-500 mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M14.75 9l-2.75 2.75m0 0l-2.75-2.75M12 18.25a6 6 0 006-6v-1.5a6 6 0 00-6-6V3.75a6 6 0 00-6 6v1.5a6 6 0 006 6z" />
+        </svg>
+        <h3 class="text-xl font-semibold text-gray-900">Dedicated Support</h3>
+        <p class="mt-2 text-gray-600 text-lg">Our expert team is always ready to help you 24/7.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="p-8 text-center border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transform hover:scale-105 transition duration-300 bg-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-red-500 mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 15L3 9m0 0l6-6M9 15h12a2 2 0 002-2V7a2 2 0 00-2-2H9m12 8v-2m0 2H9" />
+        </svg>
+        <h3 class="text-xl font-semibold text-gray-900">Easy Returns</h3>
+        <p class="mt-2 text-gray-600 text-lg">We ensure a seamless and hassle-free return process.</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="p-8 text-center border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transform hover:scale-105 transition duration-300 bg-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-gray-500 mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 15a4 4 0 110-8 4 4 0 010 8z" />
+        </svg>
+        <h3 class="text-xl font-semibold text-gray-900">Secure Payments</h3>
+        <p class="mt-2 text-gray-600 text-lg">Your payment information is protected with top security.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- bggggggggggggggg -->
+<section class="py-16 md:py-24 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="flex flex-col md:flex-row items-center md:items-start md:space-x-12">
+      <div class="md:w-1/2 mb-8 md:mb-0 text-center md:text-left">
+        <h2 class="text-4xl font-extrabold text-gray-900 mb-4">
+           Find Your Perfect Match
+        </h2>
+          <div class="bg-gray-50 rounded-2xl p-6 shadow-lg">
+            <p class="text-xl text-gray-700 mb-6 leading-relaxed">
+              We're committed to making your shopping experience effortless and enjoyable. With fast delivery, easy returns, secure payments, and friendly support, everything is designed to give you comfort, confidence, and convenience from the moment you land on our site to the time your order arrives at your door.
+            </p>
+            <a href="#" class="inline-flex items-center text-black font-semibold hover:text-gray-700 transition-colors">
+              Shop Now
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+          </div>
+       
+      </div>
+
+      <div class="md:w-1/2 flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-6 items-center">
+        <div class="w-full md:w-1/2">
+          <img src="./src/img/photo-1648111145286-72ce9241b308.avif" alt="Fashion model 1" class="rounded-2xl shadow-lg w-full h-auto object-cover">
+        </div>
+        <div class="w-full md:w-1/2 flex flex-col space-y-4">
+          <img src="./src/img/premium_photo-1664476317145-3cdda433351e.avif" alt="Fashion model 2" class="rounded-2xl shadow-lg w-full h-auto object-cover">
+        
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Testimonials -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl container mx-auto px-4">
+    <!-- Section Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-extrabold text-gray-900">What Our Customers Say</h2>
+      <p class="mt-4 text-gray-600 max-w-2xl mx-auto text-xl">
+        Real stories from real people — here’s why they love us.
+      </p>
+    </div>
+
+    <!-- Testimonials Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <!-- Card 1 -->
+      <div class="bg-gray-50 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 text-center hover:bg-gradient-to-b hover:from-gray-50 hover:to-gray-100">
+      
+        <img src="./src/img/istockphoto-1407759041-612x612.webp" 
+             class="w-20 h-20 rounded-full mx-auto mb-4 object-cover border-4 border-white ring-2 ring-blue-500 transition duration-300 hover:scale-105" 
+             alt="Sarah">
+        <p class="italic text-gray-700 mb-4">"Amazing products, quick delivery! Will definitely order again."</p>
+        <h3 class="font-semibold text-gray-900">Sarah K.</h3>
+        <p class="text-sm text-gray-500">Verified Buyer</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-gray-50 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 text-center hover:bg-gradient-to-b hover:from-gray-50 hover:to-gray-100">
+       
+        <img src="./src/img/istockphoto-1406197730-612x612.webp" 
+             class="w-20 h-20 rounded-full mx-auto mb-4 object-cover border-4 border-white ring-2 ring-green-500 transition duration-300 hover:scale-105" 
+             alt="David">
+        <p class="italic text-gray-700 mb-4">"Customer support is fantastic. They helped me instantly."</p>
+        <h3 class="font-semibold text-gray-900">David L.</h3>
+        <p class="text-sm text-gray-500">Frequent Shopper</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-gray-50 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 text-center hover:bg-gradient-to-b hover:from-gray-50 hover:to-gray-100">
+      
+        <img src="./src/img/istockphoto-1399788030-612x612.webp" 
+             class="w-20 h-20 rounded-full mx-auto mb-4 object-cover border-4 border-white ring-2 ring-red-500 transition duration-300 hover:scale-105" 
+             alt="Emily">
+        <p class="italic text-gray-700 mb-4">"Quality is top-notch and return process was super easy."</p>
+        <h3 class="font-semibold text-gray-900">Emily R.</h3>
+        <p class="text-sm text-gray-500">Loyal Customer</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-gray-50 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 text-center hover:bg-gradient-to-b hover:from-gray-50 hover:to-gray-100">
+    
+        <img src="./src/img/istockphoto-1437816897-612x612.webp" 
+             class="w-20 h-20 rounded-full mx-auto mb-4 object-cover border-4 border-white ring-2 ring-purple-500 transition duration-300 hover:scale-105" 
+             alt="Jason">
+        <p class="italic text-gray-700 mb-4">"Secure payment and great packaging. Totally satisfied."</p>
+        <h3 class="font-semibold text-gray-900">Jason M.</h3>
+        <p class="text-sm text-gray-500">Verified Buyer</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+   <!-- Limited Offer Banner -->
+<section 
+  class="h-96 bg-cover bg-center text-white flex items-center justify-center" 
+style="background-image: url(./src/img/premium_photo-1681398731280-a08c591dfc58.avif);">
+  <div class=" flex flex-col items-center text-center space-y-4">
+    <h2 class="text-4xl font-bold">Limited Time Offer!</h2>
+    <p class="text-xl">Get up to 30% off on selected items.</p>
+      <a href="#" class="bg-white text-gray-800 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-200 transition-colors duration-300 animate-slide-in-up delay-400">
+     Buy Now
+    </a>
+    
+  </div>
+</section>
+<!-- footer -->
+<footer class="bg-gray-900 text-gray-200 pt-16">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+    
+    <!-- Logo & Description -->
+    <div>
+      <h2 class="text-2xl font-bold text-white mb-4">BrandName</h2>
+      <p class="text-white-400 text-lg">Your one-stop shop for the best products and exclusive deals. Experience shopping like never before.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-xl font-semibold text-white mb-4">Quick Links</h3>
+      <ul class="space-y-2 text-lg">
+        <li><a href="#" class="hover:text-indigo-500 transition">Home</a></li>
+        <li><a href="#" class="hover:text-indigo-500 transition">Shop</a></li>
+        <li><a href="#" class="hover:text-indigo-500 transition">About</a></li>
+        <li><a href="#" class="hover:text-indigo-500 transition">Contact</a></li>
+        <li><a href="#" class="hover:text-indigo-500 transition">FAQ</a></li>
+      </ul>
+    </div>
+
+    <!-- Customer Support -->
+    <div>
+      <h3 class="text-xl font-semibold text-white mb-4">Customer Support</h3>
+      <ul class="space-y-2 text-lg">
+        <li><a href="#" class="hover:text-indigo-500 transition">Shipping & Returns</a></li>
+        <li><a href="#" class="hover:text-indigo-500 transition">Privacy Policy</a></li>
+        <li><a href="#" class="hover:text-indigo-500 transition">Terms of Service</a></li>
+        <li><a href="#" class="hover:text-indigo-500 transition">Help Center</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter & Social -->
+    <div>
+      <h3 class="text-xl font-semibold text-white mb-4">Stay Updated</h3>
+      <form class="flex flex-col sm:flex-row gap-2">
+        <input type="email" placeholder="Enter your email" class="px-4 py-2 rounded-lg w-full text-gray-900 focus:outline-none">
+        <button type="submit" class="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-500 transition">Subscribe</button>
+      </form>
+      <div class="flex space-x-4 mt-6 text-lg">
+        <a href="#" class="hover:text-indigo-500 transition"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="hover:text-indigo-500 transition"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="hover:text-indigo-500 transition"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="hover:text-indigo-500 transition"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="mt-16 border-t border-gray-700 pt-6  text-center text-gray-400">
+    &copy; 2025 BrandName. All rights reserved.
+  </div>
+</footer>
+<script src="./js/script.js"></script>
+</body>
+</html>
+
